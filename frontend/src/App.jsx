@@ -14,7 +14,7 @@ export default function App() {
       <h1>Containerized React App</h1>
       <p data-testid="student">{STUDENT.name} | {STUDENT.id}</p>
       <p>{STUDENT.course}</p>
-      <p className="tag">Deployed via Jenkins CI/CD - v1</p>
+      <p className="tag">Deployed via Jenkins CI/CD - v2</p>
       <button onClick={() => setCount((c) => c + 1)}>Clicks: {count}</button>
     </main>
   )
