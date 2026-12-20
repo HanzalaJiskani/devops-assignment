@@ -1,0 +1,4 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; }
+.card { max-width: 520px; margin: 12vh auto; padding: 2rem; background: #1e293b; border-radius: 12px; text-align: center; }
+.tag { color: #38bdf8; }
+button { padding: .6rem 1.2rem; border: 0; border-radius: 8px; background: #38bdf8; color: #0f172a; font-weight: 600; cursor: pointer; }
